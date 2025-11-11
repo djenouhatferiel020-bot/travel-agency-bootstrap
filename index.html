@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fifi Travel Agency</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        background: #f8f9fa;
+      }
+      h1,
+      h2,
+      h5 {
+        font-family: "Playfair Display", serif;
+      }
+      h1 {
+        font-size: 3.3rem;
+      }
+      h2 {
+        font-size: 2rem;
+      }
+      .navbar {
+        background: #1a1a1a;
+      }
+      .navbar-brand,
+      .navbar-nav .nav-link {
+        color: #fff;
+        font-weight: 600;
+        transition: 0.3s;
+      }
+      .navbar-nav .nav-link:hover {
+        color: #d4c1a3;
+      }
+      .hero {
+        background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop")
+          center/cover no-repeat;
+        color: white;
+        height: 60vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+      .hero h1 {
+        font-weight: 800;
+        text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+      }
+      .hero p {
+        font-size: 1.4rem;
+        text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.5);
+      }
+      .btn-primary {
+        background: linear-gradient(45deg, #d4c1a3, #e3d5b8);
+        border: none;
+      }
+      .btn-primary:hover {
+        background: linear-gradient(45deg, #e3d5b8, #d4c1a3);
+      }
+      .destination-img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        border-radius: 12px;
+        transition: transform 0.3s;
+      }
+      .destination-img:hover {
+        transform: scale(1.05);
+      }
+      .card-body h5 {
+        font-weight: 700;
+        font-size: 1.3rem;
+        margin-bottom: 0.5rem;
+      }
+      .card-body p {
+        color: #555;
+        font-size: 1rem;
+      }
+      .accordion-button {
+        background: #fff;
+        color: #333;
+        font-weight: 600;
+      }
+      .accordion-button:not(.collapsed) {
+        background: #d4c1a3;
+        color: #fff;
+      }
+      .accordion-body a {
+        color: #d4c1a3;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      .accordion-body a:hover {
+        text-decoration: underline;
+      }
+      footer {
+        background: #1a1a1a;
+        color: #fff;
+        text-align: center;
+        padding: 1rem;
+        font-size: 0.95rem;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="#">Fifi Travel</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#">Accueil</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#destinations">Destinations</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#trips">Circuits</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero mb-5">
+      <div>
+        <h1>Explorez le monde avec Fifi Travel</h1>
+        <p>Des destinations de rêve pour vos vacances parfaites</p>
+        <a href="#destinations" class="btn btn-primary btn-lg mt-3"
+          >Voir nos destinations</a
+        >
+      </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="container mb-5" id="destinations">
+      <h2 class="mb-4 text-center fw-bold">Nos Destinations</h2>
+      <div class="row g-4">
+        <div class="col-md-4 col-sm-6">
+          <div class="card border-0 shadow-sm">
+            <img src="images/image1.jpg" class="destination-img" alt="Paris" />
+            <div class="card-body text-center">
+              <h5>Paris</h5>
+              <p>Découvrez la ville lumière et ses monuments iconiques.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="card border-0 shadow-sm">
+            <img src="images/image2.jpg" class="destination-img" alt="Bali" />
+            <div class="card-body text-center">
+              <h5>Bali</h5>
+              <p>Plages paradisiaques et temples mystiques.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="card border-0 shadow-sm">
+            <img
+              src="images/image3.jpg"
+              class="destination-img"
+              alt="New York"
+            />
+            <div class="card-body text-center">
+              <h5>New York</h5>
+              <p>
+                La ville qui ne dort jamais avec ses gratte-ciels légendaires.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trips / Accordion Section -->
+    <section class="container mb-5" id="trips">
+      <h2 class="mb-4 text-center fw-bold">Nos Circuits Organisés</h2>
+      <div class="accordion" id="tripsAccordion">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingOne">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#trip1"
+            >
+              Circuit Europe
+            </button>
+          </h2>
+          <div
+            id="trip1"
+            class="accordion-collapse collapse show"
+            data-bs-parent="#tripsAccordion"
+          >
+            <div class="accordion-body">
+              10 jours à travers Paris, Rome et Barcelone.
+              <a href="#">Voir les détails</a>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingTwo">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#trip2"
+            >
+              Circuit Asie
+            </button>
+          </h2>
+          <div
+            id="trip2"
+            class="accordion-collapse collapse"
+            data-bs-parent="#tripsAccordion"
+          >
+            <div class="accordion-body">
+              12 jours au Japon, Bali et Thaïlande.
+              <a href="#">Voir les détails</a>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingThree">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#trip3"
+            >
+              Circuit Amérique
+            </button>
+          </h2>
+          <div
+            id="trip3"
+            class="accordion-collapse collapse"
+            data-bs-parent="#tripsAccordion"
+          >
+            <div class="accordion-body">
+              8 jours à New York, Rio et Cancun.
+              <a href="#">Voir les détails</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="container mb-5" id="contact">
+      <h2 class="mb-4 text-center fw-bold">Contactez-nous</h2>
+      <form class="mx-auto" style="max-width: 600px">
+        <div class="mb-3">
+          <label class="form-label">Nom</label>
+          <input type="text" class="form-control" required />
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" required />
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Destination d'intérêt</label>
+          <input type="text" class="form-control" required />
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Message</label>
+          <textarea class="form-control" rows="4" required></textarea>
+        </div>
+        <div class="text-center">
+          <button type="submit" class="btn btn-primary">Envoyer</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      &copy; 2025 Fifi Travel Agency |
+      <a href="#" class="text-white mx-2">Facebook</a> |
+      <a href="#" class="text-white mx-2">Instagram</a> |
+      <a href="#" class="text-white mx-2">Twitter</a>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
